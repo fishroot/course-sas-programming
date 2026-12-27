@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_explicit_output",
+  "source_file": "Doing More with SAS Programming/Week 1 - Course Overview and Controlling Data Step Processing/p201a06.sas",
+  "source_blob_sha": "b36f9f24ad8b07d16a748003c3184fac7b772f65",
+  "source_commit": "a10cc0d79ca4a85e04f1cf3f2b3c6f5b475d7b29",
+  "notes": "Explicit OUTPUT per projection year (third OUTPUT left commented as authored). SASHELP.SHOES replaced by a 10-row stand-in WORK.SHOES; only edit is the table name."
+}

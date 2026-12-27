@@ -1,0 +1,53 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          ***********************************************************;
+5          *  Activity 5.04                                          *;
+6          *    1) Modify the LABEL statement in the DATA step to    *;
+7          *       label the Invoice column as Invoice Price.        *;
+8          *    2) Run the program. Why do the labels appear in the  *;
+9          *       PROC MEANS report but not in the PROC PRINT       *;
+10         *       report? Fix the program and run it again.         *;
+11         ***********************************************************;
+12
+13         data cars_update;
+14             set sashelp.cars;
+15         	keep Make Model MSRP Invoice AvgMPG;
+16         	AvgMPG=mean(MPG_Highway, MPG_City);
+17         	label MSRP="Manufacturer Suggested Retail Price"
+18                   AvgMPG="Average Miles per Gallon"
+19                   Invoice="Invoice Price";
+20         run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.CARS_UPDATE has 100 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+21
+22         proc means data=cars_update min mean max;
+23             var MSRP Invoice;
+24         run;
+NOTE: There were 100 observations read from the data set WORK.CARS_UPDATE.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25
+26         proc print data=cars_update;
+27             var Make Model MSRP Invoice AvgMPG;
+28         run;
+
+NOTE: There were 100 observations read from the data set WORK.CARS_UPDATE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30

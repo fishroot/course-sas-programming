@@ -1,0 +1,50 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* small stand-in for SASHELP.SHOES (same columns), so the script reads local rows */
+5          data work.shoes;
+6              infile datalines dlm='|';
+7              length Region $25 Product $14 Subsidiary $25;
+8              input Region $ Product $ Subsidiary $ Stores Sales Inventory Returns;
+9              format Sales Inventory Returns dollar12.;
+10             datalines;
+21         ;
+22         run;
+
+NOTE: The data set WORK.SHOES has 10 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24         proc sort data=work.shoes out=sort_shoes;
+25             by Region Product;
+26         run;
+NOTE: There were 10 observations read from the data set WORK.SHOES.
+NOTE: The data set WORK.SORT_SHOES has 10 observations and 7 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+27
+28         data profitsummary;
+29             set sort_shoes;
+30             by Region Product;
+31             Profit=Sales-Returns;
+32             if first.Product then TotalProfit=0;
+33             TotalProfit+Profit;
+34             if last.Product=1;
+35             keep Region Product TotalProfit;
+36             format TotalProfit dollar12.;
+37         run;
+
+NOTE: There were 10 observations read from the data set WORK.SORT_SHOES.
+NOTE: The data set WORK.PROFITSUMMARY has 7 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

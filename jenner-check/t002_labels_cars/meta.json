@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_labels_cars",
+  "source_file": "Getting Started with SAS Programming/Week 5 - Analyzing and Reporting on Data/p105a04.sas",
+  "source_blob_sha": "0911952d2742b5c7ec2084511703f097bd28c68c",
+  "source_commit": "a10cc0d79ca4a85e04f1cf3f2b3c6f5b475d7b29",
+  "notes": "LABEL statement in DATA step, PROC MEANS and PROC PRINT on SASHELP.CARS. Unmodified."
+}

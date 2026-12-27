@@ -1,0 +1,53 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          ***********************************************************;
+5          *  Activity 1.03                                          *;
+6          *    1) View the code. How many steps are in the program? *;
+7          *    2) How many statements are in the PROC PRINT step?   *;
+8          *    3) How many global statements are in the program?    *;
+9          *    4) Run the program and view the log.                 *;
+10         *    5) How many observations were read by the PROC PRINT *;
+11         *       step?                                             *;
+12         ***********************************************************;
+13
+14         data mycars;
+15         	set sashelp.cars;
+16         	AvgMPG=mean(mpg_city, mpg_highway);
+17         run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.MYCARS has 100 observations and 16 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+18
+19         title "Cars with Average MPG Over 35";
+20         proc print data=mycars;
+21         	var make model type avgmpg;
+22         	where AvgMPG > 35;
+23         run;
+NOTE: No observations were selected from data set WORK.MYCARS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25         title "Average MPG by Car Type";
+26         proc means data=mycars mean min max maxdec=1;
+27         	var avgmpg;
+28         	class type;
+29         run;
+NOTE: There were 100 observations read from the data set WORK.MYCARS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+30
+31         title;

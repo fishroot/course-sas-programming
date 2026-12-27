@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_first_last_profit",
+  "source_file": "Doing More with SAS Programming/Week 2 - Summarizing Data/p202p05.sas",
+  "source_blob_sha": "701e79715cc5df3ce75588595fc162aea919f4b5",
+  "source_commit": "a10cc0d79ca4a85e04f1cf3f2b3c6f5b475d7b29",
+  "notes": "PROC SORT then BY-group FIRST./LAST. running total. SASHELP.SHOES replaced by a 10-row stand-in WORK.SHOES; only edit is the table name."
+}

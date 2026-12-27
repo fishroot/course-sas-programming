@@ -1,0 +1,117 @@
+                                                   The Jenner System               05:47 Sunday, December 27, 2026     1
+
+                                                  The MEANS Procedure
+
+           Variable    Label                                        Minimum             Mean          Maximum
+           --------------------------------------------------------------------------------------------------
+           MSRP        Manufacturer Suggested Retail Price    19785.0000000    29440.2000000    56875.0000000
+           Invoice     Invoice Price                          17472.0000000    26476.2900000    51187.0000000
+           --------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               05:47 Sunday, December 27, 2026     2
+
+                                                                                     Avg
+                                Obs     Make     Model           MSRP    Invoice     MPG
+
+                                  1    Make A    A334 4dr       24620     21911     23.5
+                                  2    Make A    A764 4dr       23010     20478     27.0
+                                  3    Make A    A804 4dr       32010     28488     24.5
+                                  4    Make A    E162 4dr       20645     18993     25.5
+                                  5    Make A    E592 4dr       26255     24154     25.0
+                                  6    Make A    G643 2dr       48970     43093     19.5
+                                  7    Make A    G839 SUV       41670     37086     17.0
+                                  8    Make A    K420 4dr       29500     26550     22.5
+                                  9    Make A    K890 4dr       23890     21501     23.5
+                                 10    Make A    M471 2dr       49000     44590     21.5
+                                 11    Make A    R248 4dr       25525     22462     29.0
+                                 12    Make A    R678 4dr       31135     27398     28.0
+                                 13    Make A    R718 4dr       27135     23878     29.0
+                                 14    Make A    S925 SUV       32550     29295     20.0
+                                 15    Make A    T506 4dr       21375     19451     26.0
+                                 16    Make A    T976 4dr       28770     26180     26.5
+                                 17    Make A    V321 Wagon     25180     22913     25.0
+                                 18    Make A    V557 2dr       43880     40369     20.0
+                                 19    Make B    A962 SUV       43665     40171     15.0
+                                 20    Make B    C113 4dr       20670     18189     25.5
+                                 21    Make B    C543 4dr       26275     23122     25.0
+                                 22    Make B    E358 Wagon     28295     24899     24.0
+                                 23    Make B    E594 2dr       38995     34705     19.0
+                                 24    Make B    G371 4dr       29520     26863     23.0
+                                 25    Make B    G801 4dr       22130     20138     26.0
+                                 26    Make B    G841 4dr       23910     21758     23.5
+                                 27    Make B    M199 4dr       25550     22739     28.5
+                                 28    Make B    M629 4dr       31155     27727     28.0
+                                 29    Make B    R680 2dr       56875     51187     22.5
+                                 30    Make B    R876 SUV       34790     31658     20.0
+                                 31    Make B    S457 4dr       21400     19688     26.0
+                                 32    Make B    S927 4dr       28790     26486     26.5
+                                 33    Make B    V285 4dr       24640     22176     24.0
+                                 34    Make B    V715 4dr       23035     20731     23.5
+                                 35    Make B    V755 4dr       32035     28831     24.5
+                                 36    Make C    A494 4dr       26300     23407     25.5
+                                 37    Make C    A964 4dr       20690     18414     26.0
+                                 38    Make C    E322 4dr       29545     27181     27.0
+                                 39    Make C    E752 4dr       22150     20378     26.5
+                                 40    Make C    E792 4dr       23935     22020     27.5
+                                 41    Make C    G999 SUV       35570     31657     18.5
+                                 42    Make C    K150 4dr       19785     17806     25.0
+                                 43    Make C    K580 4dr       31180     28062     28.0
+                                 44    Make C    M395 Wagon     26195     23575     27.5
+                                 45    Make C    M631 2dr       46895     42674     22.5
+                                 46    Make C    R408 4dr       21420     18849     26.0
+                                 47    Make C    R838 4dr       27030     23786     25.0
+                                 48    Make C    R878 4dr       28815     25357     26.5
+                                 49    Make C    T236 4dr       24665     22445     23.5
+                                 50    Make C    T666 4dr       30275     27550     23.5
+                                 51    Make C    V717 2dr       41775     38433     21.5
+                                 52    Make C    V913 SUV       44690     39327     15.5
+                                 53    Make D    C273 4dr       29565     26017     27.0
+                                 54    Make D    C703 4dr       22175     19514     26.5
+                                 55    Make D    E518 Wagon     24975     21978     22.0
+                                 56    Make D    E754 2dr       49675     44210     21.0
+                                 57    Make D    E950 SUV       36590     32931     18.5
+                                 58    Make D    G101 4dr       19810     18027     25.0
+                                 59    Make D    G531 4dr       31200     28392     24.5
+                                 60    Make D    M359 4dr       21445     19086     26.0
+                                 61    Make D    M789 4dr       27050     24074     25.5
+                                 62    Make D    M829 4dr       28835     25663     27.0
+                                 63    Make D    R136 SUV       27470     24997     17.5
+                                 64    Make D    S187 4dr       24690     22714     24.0
+                                 65    Make D    S617 4dr       30295     27871     23.0
+                                 66    Make D    T432 Wagon     24095     22167     23.0
+                                 67    Make D    T668 2dr       54795     48219     22.0
+                                 68    Make D    V445 4dr       26325     23692     25.0
+                                 69    Make D    V875 4dr       31930     28737     24.5
+                                 70    Make D    V915 4dr       27930     25137     25.5
+                                 71    Make E    A224 4dr       29590     26335     27.0
+                                 72    Make E    A654 4dr       22195     19753     26.5
+                                 73    Make E    C469 Wagon     22000     19580     26.0
+                                 74    Make E    C705 2dr       39700     35730     21.0
+                                 75    Make E    E482 4dr       25440     23404     24.0
+                                 76    Make E    E912 4dr       23830     21923     24.0
+                                 77    Make E    E952 4dr       19830     18243     24.5
+                                 78    Make E    G259 SUV       29465     26223     15.5
+                                 79    Make E    K310 4dr       21465     19318     26.5
+                                 80    Make E    K740 4dr       27075     24367     25.5
+                                 81    Make E    M555 Wagon     22875     20587     25.0
+                                 82    Make E    M791 2dr       44795     40763     20.0
+                                 83    Make E    M987 SUV       28495     26215     17.5
+                                 84    Make E    R138 4dr       24710     21744     24.0
+                                 85    Make E    R568 4dr       30320     26681     23.5
+                                 86    Make E    T396 4dr       26345     23973     29.0
+                                 87    Make E    T826 4dr       31955     29079     28.5
+                                 88    Make E    T866 4dr       27955     25439     22.0
+                                 89    Make E    V173 SUV       38585     33954     21.0
+                                 90    Make F    A248 Pickup    31770     27957     16.0
+                                 91    Make F    C433 4dr       25465     22409     24.0
+                                 92    Make F    C863 4dr       23855     20992     23.5
+                                 93    Make F    C903 4dr       19855     17472     25.0
+                                 94    Make F    E210 SUV       30490     27441     16.0
+                                 95    Make F    E556 Pickup    30485     27741     17.5
+                                 96    Make F    G261 4dr       21490     19555     26.0
+                                 97    Make F    G691 4dr       27100     24661     25.5
+                                 98    Make F    K506 Wagon     25115     22854     25.0
+                                 99    Make F    K742 2dr       34815     32029     20.0
+                                100    Make F    M519 4dr       30340     27002     23.5
+

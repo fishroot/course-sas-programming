@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_transpose_class",
+  "source_file": "Doing More with SAS Programming/Week 7 - Restructuring Tables/p207a03.sas",
+  "source_blob_sha": "c60aef8c0ec071eea9975854fb63fb410fa54c16",
+  "source_commit": "a10cc0d79ca4a85e04f1cf3f2b3c6f5b475d7b29",
+  "notes": "PROC PRINT and PROC TRANSPOSE on SASHELP.CLASS. Unmodified (activity prose is comments)."
+}
