@@ -1,0 +1,47 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          ***********************************************************;
+5          *  Activity 7.03                                          *;
+6          *  1) Highlight the PROC PRINT step and run the selection.*;
+7          *     Note how many rows are in the SASHELP.CLASS table.  *;
+8          *  2) Highlight the PROC TRANSPOSE step and run the       *;
+9          *     selection. Answer the following questions:          *;
+10         *     Which columns from the input table are transposed   *;
+11         *     into rows?                                          *;
+12         *     What does each column in the output table represent?*;
+13         *     What is the name of the output table?               *;
+14         ***********************************************************;
+15
+16         proc print data=sashelp.class;
+17         run;
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         proc transpose data=sashelp.class;
+20         run;
+NOTE: The data set WORK.DATA1 has 3 observations and 20 variables.
+NOTE: PROCEDURE TRANSPOSE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21
+22         ***********************************************************;
+23         *  Activity 7.04                                          *;
+24         *  1) Add the OUT= option on the PROC TRANSPOSE statement *;
+25         *     (in the program above) to create an output table    *;
+26         *     named CLASS_T.                                      *;
+27         *  2) Add the following ID statement and run the step.    *;
+28         *     What changes in the results?                        *;
+29         *        id Name;                                         *;
+30         *  3) Add the following VAR statement and run the step.   *;
+31         *     What changes in the results?                        *;
+32         *        var Height Weight;                               *;
+33         ***********************************************************;

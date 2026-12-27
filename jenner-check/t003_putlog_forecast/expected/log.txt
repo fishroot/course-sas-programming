@@ -1,0 +1,80 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* small stand-in for SASHELP.SHOES (same columns), so the script reads local rows */
+5          data work.shoes;
+6              infile datalines dlm='|';
+7              length Region $25 Product $14 Subsidiary $25;
+8              input Region $ Product $ Subsidiary $ Stores Sales Inventory Returns;
+9              format Sales Inventory Returns dollar12.;
+10             datalines;
+21         ;
+22         run;
+
+NOTE: The data set WORK.SHOES has 10 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24         ***********************************************************;
+25         *  Activity 1.05b (SAS Studio)                            *;
+26         *  1) Run the program. Observe the values of Year and     *;
+27         *     ProjectedSales written in the log.                  *;
+28         *  2) How many rows are in the input and output tables?   *;
+29         ***********************************************************;
+30
+31         data forecast;
+32         	set work.shoes;
+33         	keep Region Product Subsidiary Year ProjectedSales;
+34         	format ProjectedSales dollar10.;
+35         	Year=1;
+36         	ProjectedSales=Sales*1.05;
+37         	putlog Year= ProjectedSales= _N_=;
+38         	Year=2;
+39         	ProjectedSales=ProjectedSales*1.05;
+40         	putlog Year= ProjectedSales= _N_=;
+41         	Year=3;
+42         	ProjectedSales=ProjectedSales*1.05;
+43         	putlog Year= ProjectedSales= _N_=;
+44         run;
+Year=1 ProjectedSales=$31,249 _N_=1
+Year=2 ProjectedSales=$32,812 _N_=1
+Year=3 ProjectedSales=$34,452 _N_=1
+Year=1 ProjectedSales=$89,822 _N_=2
+Year=2 ProjectedSales=$94,313 _N_=2
+Year=3 ProjectedSales=$99,029 _N_=2
+Year=1 ProjectedSales=$10,370 _N_=3
+Year=2 ProjectedSales=$10,888 _N_=3
+Year=3 ProjectedSales=$11,433 _N_=3
+Year=1 ProjectedSales=$16,191 _N_=4
+Year=2 ProjectedSales=$17,001 _N_=4
+Year=3 ProjectedSales=$17,851 _N_=4
+Year=1 ProjectedSales=$46,305 _N_=5
+Year=2 ProjectedSales=$48,620 _N_=5
+Year=3 ProjectedSales=$51,051 _N_=5
+Year=1 ProjectedSales=$65,427 _N_=6
+Year=2 ProjectedSales=$68,698 _N_=6
+Year=3 ProjectedSales=$72,133 _N_=6
+Year=1 ProjectedSales=$40,940 _N_=7
+Year=2 ProjectedSales=$42,986 _N_=7
+Year=3 ProjectedSales=$45,136 _N_=7
+Year=1 ProjectedSales=$74,760 _N_=8
+Year=2 ProjectedSales=$78,498 _N_=8
+Year=3 ProjectedSales=$82,423 _N_=8
+Year=1 ProjectedSales=$22,523 _N_=9
+Year=2 ProjectedSales=$23,649 _N_=9
+Year=3 ProjectedSales=$24,831 _N_=9
+Year=1 ProjectedSales=$18,932 _N_=10
+Year=2 ProjectedSales=$19,878 _N_=10
+Year=3 ProjectedSales=$20,872 _N_=10
+
+NOTE: There were 10 observations read from the data set WORK.SHOES.
+NOTE: The data set WORK.FORECAST has 10 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_putlog_forecast",
+  "source_file": "Doing More with SAS Programming/Week 1 - Course Overview and Controlling Data Step Processing/p201a05b.sas",
+  "source_blob_sha": "03045318ecc76fbbd7ed1d05659088df05434d34",
+  "source_commit": "a10cc0d79ca4a85e04f1cf3f2b3c6f5b475d7b29",
+  "notes": "Implicit-output DATA step with PUTLOG over three projection years. SASHELP.SHOES replaced by a 10-row stand-in WORK.SHOES created in autoexec.sas; the only script edit is the table name."
+}

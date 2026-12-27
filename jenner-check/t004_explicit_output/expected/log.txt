@@ -1,0 +1,53 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* small stand-in for SASHELP.SHOES (same columns), so the script reads local rows */
+5          data work.shoes;
+6              infile datalines dlm='|';
+7              length Region $25 Product $14 Subsidiary $25;
+8              input Region $ Product $ Subsidiary $ Stores Sales Inventory Returns;
+9              format Sales Inventory Returns dollar12.;
+10             datalines;
+21         ;
+22         run;
+
+NOTE: The data set WORK.SHOES has 10 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24         ***********************************************************;
+25         *  Activity 1.06                                          *;
+26         *  1) Add an explicit OUTPUT statement after each         *;
+27         *     ProjectedSales assignment statement. Run the program*;
+28         *     How many rows are in the output table?              *;
+29         *  2) Comment the final OUTPUT statement and run the      *;
+30         *     program again. ARe rows where Year=3 written to the *;
+31         *     new table?                                          *;
+32         ***********************************************************;
+33
+34         data forecast;
+35         	set work.shoes;
+36         	keep Region Product Subsidiary Year ProjectedSales;
+37         	format ProjectedSales dollar10.;
+38             Year=1;
+39         	ProjectedSales=Sales*1.05;
+40         	output;
+41         	Year=2;
+42         	ProjectedSales=ProjectedSales*1.05;
+43         	output;
+44         	Year=3;
+45         	ProjectedSales=ProjectedSales*1.05;
+46         	*output;
+47         run;
+
+NOTE: There were 10 observations read from the data set WORK.SHOES.
+NOTE: The data set WORK.FORECAST has 20 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

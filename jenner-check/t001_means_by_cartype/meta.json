@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_means_by_cartype",
+  "source_file": "Getting Started with SAS Programming/Week 1 - Course Overview and Essentials/p101a03.sas",
+  "source_blob_sha": "ac1c001c06431799c2eafc393f81798ba794c8d7",
+  "source_commit": "a10cc0d79ca4a85e04f1cf3f2b3c6f5b475d7b29",
+  "notes": "AvgMPG derived with MEAN(); PROC PRINT with WHERE and PROC MEANS with CLASS on SASHELP.CARS. Unmodified."
+}
